@@ -2,261 +2,673 @@
   {
     "location": {
       "filePath": "main.bal",
-      "startLine": 20,
-      "endLine": 20,
-      "startColumn": 18,
-      "endColumn": 26,
-      "startOffset": 739,
-      "length": 8
-    },
-    "rule": {
-      "id": "ballerina/log:1",
-      "numericId": 1,
-      "description": "A configurable value that may hold a secret is written to the log.",
-      "ruleKind": "VULNERABILITY"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
       "startLine": 21,
       "endLine": 21,
-      "startColumn": 36,
-      "endColumn": 44,
-      "startOffset": 786,
-      "length": 8
+      "startColumn": 19,
+      "endColumn": 27,
+      "startOffset": 739,
+      "length": 8,
+      "snippet": "password"
     },
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "068f7d3990df6855aa1753370a373219:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
       "startLine": 22,
       "endLine": 22,
-      "startColumn": 28,
-      "endColumn": 36,
-      "startOffset": 827,
-      "length": 8
+      "startColumn": 37,
+      "endColumn": 45,
+      "startOffset": 786,
+      "length": 8,
+      "snippet": "password"
     },
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "56cd65f2df3415b3975ecd2979e446d8:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
       "startLine": 23,
       "endLine": 23,
-      "startColumn": 30,
-      "endColumn": 38,
-      "startOffset": 870,
-      "length": 8
+      "startColumn": 29,
+      "endColumn": 37,
+      "startOffset": 827,
+      "length": 8,
+      "snippet": "password"
     },
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "b728548c9cad52ff2edf0e22867fd290:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
       "startLine": 24,
       "endLine": 24,
+      "startColumn": 31,
+      "endColumn": 39,
+      "startOffset": 870,
+      "length": 8,
+      "snippet": "password"
+    },
+    "rule": {
+      "id": "ballerina/log:1",
+      "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
+      "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
+      "ruleKind": "VULNERABILITY"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "a5c429acc365bebd1baf945ea7b398ad:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 25,
+      "endLine": 25,
+      "startColumn": 41,
+      "endColumn": 49,
+      "startOffset": 921,
+      "length": 8,
+      "snippet": "password"
+    },
+    "rule": {
+      "id": "ballerina/log:1",
+      "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
+      "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
+      "ruleKind": "VULNERABILITY"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "e769af2a67a4828c0f1a5c4475531747:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 26,
+      "endLine": 26,
       "startColumn": 40,
       "endColumn": 48,
-      "startOffset": 921,
-      "length": 8
-    },
-    "rule": {
-      "id": "ballerina/log:1",
-      "numericId": 1,
-      "description": "A configurable value that may hold a secret is written to the log.",
-      "ruleKind": "VULNERABILITY"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 25,
-      "endLine": 25,
-      "startColumn": 39,
-      "endColumn": 47,
       "startOffset": 971,
-      "length": 8
+      "length": 8,
+      "snippet": "password"
     },
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "6206dd3d1fb03c104473073d67c5ff46:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
-      "startLine": 25,
-      "endLine": 25,
-      "startColumn": 56,
-      "endColumn": 60,
+      "startLine": 26,
+      "endLine": 26,
+      "startColumn": 57,
+      "endColumn": 61,
       "startOffset": 988,
-      "length": 4
+      "length": 4,
+      "snippet": "user"
     },
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `user` is written to the log.",
+    "hint": "Remove `user` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "6206dd3d1fb03c104473073d67c5ff46:2"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
-      "startLine": 26,
-      "endLine": 26,
-      "startColumn": 18,
-      "endColumn": 26,
-      "startOffset": 1013,
-      "length": 8
-    },
-    "rule": {
-      "id": "ballerina/log:1",
-      "numericId": 1,
-      "description": "A configurable value that may hold a secret is written to the log.",
-      "ruleKind": "VULNERABILITY"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 26,
-      "endLine": 26,
-      "startColumn": 35,
-      "endColumn": 39,
-      "startOffset": 1030,
-      "length": 4
-    },
-    "rule": {
-      "id": "ballerina/log:1",
-      "numericId": 1,
-      "description": "A configurable value that may hold a secret is written to the log.",
-      "ruleKind": "VULNERABILITY"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 35,
-      "endLine": 35,
+      "startLine": 27,
+      "endLine": 27,
       "startColumn": 19,
       "endColumn": 27,
-      "startOffset": 1207,
-      "length": 8
+      "startOffset": 1013,
+      "length": 8,
+      "snippet": "password"
     },
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "8cd9a91aa0faade5cb4d95a3f4f88a31:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
-      "startLine": 41,
-      "endLine": 41,
-      "startColumn": 29,
-      "endColumn": 33,
-      "startOffset": 1460,
-      "length": 4
-    },
-    "rule": {
-      "id": "ballerina/log:1",
-      "numericId": 1,
-      "description": "A configurable value that may hold a secret is written to the log.",
-      "ruleKind": "VULNERABILITY"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 41,
-      "endLine": 41,
+      "startLine": 27,
+      "endLine": 27,
       "startColumn": 36,
-      "endColumn": 44,
-      "startOffset": 1467,
-      "length": 8
+      "endColumn": 40,
+      "startOffset": 1030,
+      "length": 4,
+      "snippet": "user"
     },
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `user` is written to the log.",
+    "hint": "Remove `user` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "8cd9a91aa0faade5cb4d95a3f4f88a31:2"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
-      "startLine": 46,
-      "endLine": 46,
-      "startColumn": 50,
-      "endColumn": 58,
-      "startOffset": 1637,
-      "length": 8
+      "startLine": 36,
+      "endLine": 36,
+      "startColumn": 20,
+      "endColumn": 28,
+      "startOffset": 1207,
+      "length": 8,
+      "snippet": "password"
     },
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule1/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "5a7e102f77d761eba74f37e49cae609b:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 42,
+      "endLine": 42,
+      "startColumn": 30,
+      "endColumn": 34,
+      "startOffset": 1460,
+      "length": 4,
+      "snippet": "user"
+    },
+    "rule": {
+      "id": "ballerina/log:1",
+      "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
+      "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
+      "ruleKind": "VULNERABILITY"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `user` is written to the log.",
+    "hint": "Remove `user` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "3a8b37f91d6650c16351cea5b2500f15:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 42,
+      "endLine": 42,
+      "startColumn": 37,
+      "endColumn": 45,
+      "startOffset": 1467,
+      "length": 8,
+      "snippet": "password"
+    },
+    "rule": {
+      "id": "ballerina/log:1",
+      "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
+      "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
+      "ruleKind": "VULNERABILITY"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "3a8b37f91d6650c16351cea5b2500f15:2"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 47,
+      "endLine": 47,
+      "startColumn": 51,
+      "endColumn": 59,
+      "startOffset": 1637,
+      "length": 8,
+      "snippet": "password"
+    },
+    "rule": {
+      "id": "ballerina/log:1",
+      "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
+      "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
+      "ruleKind": "VULNERABILITY"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "0d0df3ab7e69d85020d8fc67ebb13582:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 52,
+      "endLine": 52,
+      "startColumn": 39,
+      "endColumn": 47,
+      "startOffset": 1805,
+      "length": 8,
+      "snippet": "password"
+    },
+    "rule": {
+      "id": "ballerina/log:1",
+      "numericId": 1,
+      "name": "Configurable variables that may hold secrets should not be logged",
+      "description": "A configurable value that may hold a secret is written to the log.",
+      "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "leak"
+      ],
+      "standards": {
+        "cwe": [
+          532
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              9
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "TRIVIAL",
+      "ruleKind": "VULNERABILITY"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
+    "message": "Configurable variable `password` is written to the log.",
+    "hint": "Remove `password` from the log statement, or redact it before logging.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "c3fb2684bd1a0a8ce48f10a0de5872f0:1"
+    }
   }
 ]

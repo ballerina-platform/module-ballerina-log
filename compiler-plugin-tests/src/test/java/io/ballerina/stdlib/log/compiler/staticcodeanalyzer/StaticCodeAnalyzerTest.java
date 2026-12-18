@@ -67,9 +67,10 @@ public class StaticCodeAnalyzerTest {
             JsonNode ruleNode = findRuleNode(rulesNode, rule.getId());
             Assert.assertNotNull(ruleNode, "Rule with id " + rule.getId() + " not found in rules.json");
             Assert.assertEquals(ruleNode.path("kind").asText(), VULNERABILITY.name());
-            Assert.assertEquals(ruleNode.path("description").asText(), rule.getDescription());
-            Assert.assertFalse(ruleNode.path("name").asText().isBlank(),
-                    "Rule " + rule.getId() + " is missing a name");
+            for (String field : List.of("name", "description", "message", "hint", "remediationEffort")) {
+                Assert.assertFalse(ruleNode.path(field).asText().isBlank(),
+                        "Rule " + rule.getId() + " is missing a " + field);
+            }
             Assert.assertFalse(ruleNode.path("severity").asText().isBlank(),
                     "Rule " + rule.getId() + " is missing a severity");
             Assert.assertFalse(ruleNode.path("fullDescription").asText().isBlank(),
@@ -109,22 +110,34 @@ public class StaticCodeAnalyzerTest {
         TestRunner testRunner = setupTestRunner(targetPackagePath, printStream);
         testRunner.performScan();
 
-        validateRules(testRunner.getRules());
+        validateRules(testRunner.getRules(), new ObjectMapper().readTree(Files.readString(JSON_RULES_FILE_PATH)));
         validateIssues(rule, testRunner.getIssues());
         validateOutput(console, targetPackageName);
 
         console.reset();
     }
 
-    private TestRunner setupTestRunner(Path targetPackagePath, PrintStream printStream) {
+    private TestRunner setupTestRunner(Path targetPackagePath, PrintStream printStream) throws IOException {
+        lockDependencies(targetPackagePath);
         Project project = BuildProject.load(getEnvironmentBuilder(), targetPackagePath);
         TestOptions options = TestOptions.builder(project).setOutputStream(printStream).build();
         return new TestRunner(options);
     }
 
-    private void validateRules(List<Rule> rules) {
+    // The scan tool refuses a package whose dependencies are not locked in Dependencies.toml
+    private static void lockDependencies(Path packagePath) throws IOException {
+        Files.deleteIfExists(packagePath.resolve("Dependencies.toml"));
+        Project project = BuildProject.load(getEnvironmentBuilder(), packagePath);
+        project.currentPackage().getResolution();
+        project.save();
+    }
+
+    private void validateRules(List<Rule> rules, JsonNode rulesNode) {
         for (LogRule rule : LogRule.values()) {
-            Assertions.assertRule(rules, "ballerina/log:" + rule.getId(), rule.getDescription(), VULNERABILITY);
+            JsonNode ruleNode = findRuleNode(rulesNode, rule.getId());
+            Assert.assertNotNull(ruleNode, "Rule with id " + rule.getId() + " not found in rules.json");
+            Assertions.assertRule(rules, "ballerina/log:" + rule.getId(), ruleNode.path("description").asText(),
+                    VULNERABILITY);
         }
     }
 
@@ -133,7 +146,7 @@ public class StaticCodeAnalyzerTest {
         switch (rule) {
             case AVOID_LOGGING_CONFIGURABLE_VARIABLES:
                 index = 0;
-                Assert.assertEquals(issues.size(), 13);
+                Assert.assertEquals(issues.size(), 14);
                 Assertions.assertIssue(issues, index++, "ballerina/log:1", "main.bal",
                         20, 20, Source.BUILT_IN);
                 Assertions.assertIssue(issues, index++, "ballerina/log:1", "main.bal",
@@ -163,12 +176,15 @@ public class StaticCodeAnalyzerTest {
                         41, 41, Source.BUILT_IN);
                 // A named argument holding a template expression: the pre-migration rule only unwound
                 // templates and concatenations in positional arguments, not named ones
-                Assertions.assertIssue(issues, index, "ballerina/log:1", "main.bal",
+                Assertions.assertIssue(issues, index++, "ballerina/log:1", "main.bal",
                         46, 46, Source.BUILT_IN);
+                // A comment after the argument is not quoted with it
+                Assertions.assertIssue(issues, index, "ballerina/log:1", "main.bal",
+                        51, 51, Source.BUILT_IN);
                 break;
             case AVOID_WORLD_WRITABLE_LOG_DESTINATION:
                 index = 0;
-                Assert.assertEquals(issues.size(), 9);
+                Assert.assertEquals(issues.size(), 10);
                 Assertions.assertIssue(issues, index++, "ballerina/log:2", "main.bal",
                         22, 22, Source.BUILT_IN);
                 Assertions.assertIssue(issues, index++, "ballerina/log:2", "main.bal",
@@ -185,6 +201,9 @@ public class StaticCodeAnalyzerTest {
                 // A concatenation with an explicit separator still lands inside the directory
                 Assertions.assertIssue(issues, index++, "ballerina/log:2", "main.bal",
                         97, 97, Source.BUILT_IN);
+                // The path is longer than the scan tool quotes, so the issue gets the text of the rule
+                Assertions.assertIssue(issues, index++, "ballerina/log:2", "main.bal",
+                        102, 102, Source.BUILT_IN);
                 // The same module imported under an alias, resolved through the semantic model rather than
                 // matched on the prefix as written
                 Assertions.assertIssue(issues, index++, "ballerina/log:2", "named_and_aliased.bal",

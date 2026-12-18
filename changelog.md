@@ -3,6 +3,10 @@ This file contains all the notable changes done to the Ballerina Log package thr
 
 ## [Unreleased]
 
+### Added
+
+- [Add a message, a hint and metadata to each static code analysis rule, and name the code of each issue with scan tool 1.0.0 or later](https://github.com/ballerina-platform/module-ballerina-log/pull/1468)
+
 ### Changed
 
 - [[#9301] Regroup standard library packages under new Area categories](https://github.com/ballerina-platform/ballerina-library/issues/9301)

@@ -2,11 +2,14 @@
   {
     "id": 1,
     "kind": "VULNERABILITY",
-    "name": "Potentially-sensitive configurable variables are logged",
-    "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
     "severity": "MEDIUM",
+    "name": "Configurable variables that may hold secrets should not be logged",
     "description": "A configurable value that may hold a secret is written to the log.",
-    "fullDescription": "Writing a configurable value that may hold a password, token, or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access. Omit the value, or redact it before logging.",
+    "fullDescription": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
+    "message": "A configurable variable is written to the log.",
+    "hint": "Remove the configurable variable from the log statement, or redact it before logging.",
+    "remediationEffort": "TRIVIAL",
+    "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
     "tags": [
       "log",
       "leak"
@@ -18,19 +21,49 @@
       "owasp": [
         {
           "year": 2025,
-          "categories": [9]
+          "categories": [
+            9
+          ]
         }
       ]
+    },
+    "examples": {
+      "noncompliant": [
+        {
+          "code": "import ballerina/log;\n\nconfigurable string password = ?;\nconfigurable string user = ?;\n\npublic function main() {\n    log:printInfo(password); // Noncompliant\n    log:printError(string `Error: ${password}`); // Noncompliant\n    log:printWarn(`Error: ${password}`); // Noncompliant\n    log:printError(\"Error \" + password); // Noncompliant\n    log:printWarn(\"Warning\", password = password); // Noncompliant\n    log:printError(\"Error\", password = password, user = user); // Noncompliant\n}\n"
+        }
+      ],
+      "compliant": [
+        {
+          "description": "Log a value that identifies the task instead of a configurable variable.",
+          "code": "import ballerina/log;\n\nint id = 12345;\n\npublic function main() {\n    log:printInfo(\"task executed successfully.\", id = id);\n}\n"
+        }
+      ]
+    },
+    "lifecycle": {
+      "added": {
+        "distribution": "2201.12.0",
+        "scanTool": "0.5.0",
+        "library": "2.12.0"
+      }
+    },
+    "extensions": {
+      "sonar": {
+        "cleanCodeAttribute": "TRUSTWORTHY"
+      }
     }
   },
   {
     "id": 2,
     "kind": "VULNERABILITY",
-    "name": "Avoid writing log files to world-writable directories",
-    "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
     "severity": "MEDIUM",
+    "name": "Log files should not be written to world-writable directories",
     "description": "A log file is written to a directory that any local user can write to.",
-    "fullDescription": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright. Write logs under a directory the service owns instead.",
+    "fullDescription": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+    "message": "The log file is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns.",
+    "remediationEffort": "EASY",
+    "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
     "tags": [
       "log",
       "file-system"
@@ -42,9 +75,36 @@
       "owasp": [
         {
           "year": 2025,
-          "categories": [1]
+          "categories": [
+            1
+          ]
         }
       ]
+    },
+    "examples": {
+      "noncompliant": [
+        {
+          "code": "import ballerina/log;\n\npublic function configureLogging() returns error? {\n    check log:setOutputFile(\"/tmp/application.log\"); // Noncompliant\n\n    log:Logger _ = check log:fromConfig({\n        destinations: [{'type: log:FILE, path: \"/var/tmp/service.log\"}] // Noncompliant\n    });\n}\n"
+        }
+      ],
+      "compliant": [
+        {
+          "description": "Write the log file under a directory that the service owns.",
+          "code": "import ballerina/log;\n\npublic function configureLogging() returns error? {\n    log:Logger _ = check log:fromConfig({\n        destinations: [{'type: log:FILE, path: \"./logs/service.log\"}]\n    });\n}\n"
+        }
+      ]
+    },
+    "lifecycle": {
+      "added": {
+        "distribution": "2201.13.0",
+        "scanTool": "0.11.0",
+        "library": "2.17.1"
+      }
+    },
+    "extensions": {
+      "sonar": {
+        "cleanCodeAttribute": "TRUSTWORTHY"
+      }
     }
   }
 ]
