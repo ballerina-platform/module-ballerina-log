@@ -13,7 +13,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -61,7 +61,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -109,7 +109,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -157,7 +157,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -205,7 +205,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -253,7 +253,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -301,7 +301,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -349,7 +349,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -397,7 +397,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -445,7 +445,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -493,7 +493,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -541,7 +541,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -589,7 +589,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",
@@ -637,7 +637,7 @@
     "rule": {
       "id": "ballerina/log:1",
       "numericId": 1,
-      "name": "Potentially-sensitive configurable variables are logged",
+      "name": "Configurable variables that may hold secrets should not be logged",
       "description": "A configurable value that may hold a secret is written to the log.",
       "details": "Writing a configurable value that may hold a password, token or key to the log copies that secret into log files and any downstream aggregation system, where it is retained and readable by anyone with log access.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-1",

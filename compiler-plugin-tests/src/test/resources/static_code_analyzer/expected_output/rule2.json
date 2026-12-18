@@ -51,9 +51,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -137,9 +137,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -223,9 +223,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -309,9 +309,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -395,9 +395,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -709,9 +709,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -833,9 +833,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -919,9 +919,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -1005,9 +1005,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
@@ -1091,9 +1091,9 @@
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
-      "name": "Avoid writing log files to world-writable directories",
+      "name": "Log files should not be written to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
-      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "details": "A world-writable directory, such as `/tmp`, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
       "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
       "severity": "MEDIUM",
       "tags": [
