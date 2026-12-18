@@ -28,6 +28,7 @@ import io.ballerina.compiler.syntax.tree.QualifiedNameReferenceNode;
 import io.ballerina.compiler.syntax.tree.SpecificFieldNode;
 import io.ballerina.compiler.syntax.tree.SyntaxKind;
 import io.ballerina.stdlib.log.compiler.staticcodeanalyzer.LogFunctionContext;
+import io.ballerina.stdlib.log.compiler.staticcodeanalyzer.ScanToolCompatibility;
 
 import java.util.List;
 import java.util.Locale;
@@ -50,6 +51,8 @@ import static io.ballerina.stdlib.log.compiler.staticcodeanalyzer.LogRule.AVOID_
  */
 public class AvoidWorldWritableLogDestinationRule implements LogFunctionRule {
 
+    private static final String MESSAGE = "`%s` is in a directory that any local user can write to.";
+    private static final String HINT = "Write the log file under a directory that the service owns instead of `%s`.";
     private static final String SET_OUTPUT_FILE = "setOutputFile";
     private static final String FROM_CONFIG = "fromConfig";
     private static final String DESTINATIONS_FIELD = "destinations";
@@ -117,7 +120,8 @@ public class AvoidWorldWritableLogDestinationRule implements LogFunctionRule {
 
     private void reportIfWorldWritable(LogFunctionContext context, ExpressionNode path) {
         if (isWorldWritablePath(context, path)) {
-            context.reportIssue(path.location(), getRuleId());
+            String code = ScanToolCompatibility.code(path);
+            context.reportIssue(path.location(), getRuleId(), MESSAGE, code, HINT, code);
         }
     }
 

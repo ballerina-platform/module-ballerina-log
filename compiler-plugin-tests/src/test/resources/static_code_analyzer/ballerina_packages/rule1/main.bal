@@ -47,5 +47,11 @@ function logNamedTemplateArgument() {
     log:printWarn("Warning", password = string `${password}`);
 }
 
+// A comment after the argument is not part of the code that the issue quotes
+function logArgumentWithComment() {
+    log:printInfo("Connecting", key = password // the database secret
+    );
+}
+
 configurable string password = ?;
 configurable string user = ?;

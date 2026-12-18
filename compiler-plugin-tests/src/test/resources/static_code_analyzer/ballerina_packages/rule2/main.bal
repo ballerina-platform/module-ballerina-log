@@ -97,3 +97,8 @@ public function logToConcatenatedSiblingPath() returns error? {
 public function logToConcatenatedPath() returns error? {
     check log:setOutputFile("/tmp" + "/file.log");
 }
+
+// The path is longer than the scan tool quotes, so the issue gets the message and hint of the rule
+public function logToLongTempPath() returns error? {
+    check log:setOutputFile("/tmp/reports/production/archived/quarterly/summaries/application.log");
+}

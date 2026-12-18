@@ -25,6 +25,7 @@ import io.ballerina.compiler.syntax.tree.Node;
 import io.ballerina.compiler.syntax.tree.SyntaxKind;
 import io.ballerina.compiler.syntax.tree.TemplateExpressionNode;
 import io.ballerina.stdlib.log.compiler.staticcodeanalyzer.LogFunctionContext;
+import io.ballerina.stdlib.log.compiler.staticcodeanalyzer.ScanToolCompatibility;
 
 import java.util.Set;
 
@@ -42,6 +43,8 @@ import static io.ballerina.stdlib.log.compiler.staticcodeanalyzer.LogRule.AVOID_
  */
 public class AvoidLoggingConfigurableVariablesRule implements LogFunctionRule {
 
+    private static final String MESSAGE = "Configurable variable `%s` is written to the log.";
+    private static final String HINT = "Remove `%s` from the log statement, or redact it before logging.";
     private static final Set<String> LOG_FUNCTIONS = Set.of("printDebug", "printInfo", "printWarn", "printError");
 
     @Override
@@ -84,7 +87,8 @@ public class AvoidLoggingConfigurableVariablesRule implements LogFunctionRule {
 
     private void reportIfConfigurable(LogFunctionContext context, ExpressionNode expression) {
         if (context.isConfigurable(expression)) {
-            context.reportIssue(expression.location(), getRuleId());
+            String variable = ScanToolCompatibility.code(expression);
+            context.reportIssue(expression.location(), getRuleId(), MESSAGE, variable, HINT, variable);
         }
     }
 

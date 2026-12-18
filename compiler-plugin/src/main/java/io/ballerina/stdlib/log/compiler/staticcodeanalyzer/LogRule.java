@@ -18,38 +18,22 @@
 
 package io.ballerina.stdlib.log.compiler.staticcodeanalyzer;
 
-import io.ballerina.scan.Rule;
-
-import static io.ballerina.scan.RuleKind.VULNERABILITY;
-import static io.ballerina.stdlib.log.compiler.staticcodeanalyzer.RuleFactory.createRule;
-
 /**
- * Enum to hold the log rules.
+ * Identifies the static code rules of the Ballerina log package, which are defined in {@code rules.json}.
+ *
  * @since 2.12.0
  */
 public enum LogRule {
-    AVOID_LOGGING_CONFIGURABLE_VARIABLES(createRule(1,
-            "A configurable value that may hold a secret is written to the log.", VULNERABILITY)),
-    AVOID_WORLD_WRITABLE_LOG_DESTINATION(createRule(2,
-            "A log file is written to a directory that any local user can write to.", VULNERABILITY));
+    AVOID_LOGGING_CONFIGURABLE_VARIABLES(1),
+    AVOID_WORLD_WRITABLE_LOG_DESTINATION(2);
 
-    private final Rule rule;
+    private final int id;
 
-    LogRule(Rule rule) {
-        this.rule = rule;
+    LogRule(int id) {
+        this.id = id;
     }
 
     public int getId() {
-        return this.rule.numericId();
-    }
-
-    public String getDescription() {
-        return this.rule.description();
-    }
-
-    @Override
-    public String toString() {
-        return "{\"id\":" + this.getId() + ", \"kind\":\"" + this.rule.kind() + "\"," +
-                " \"description\" : \"" + this.rule.description() + "\"}";
+        return this.id;
     }
 }

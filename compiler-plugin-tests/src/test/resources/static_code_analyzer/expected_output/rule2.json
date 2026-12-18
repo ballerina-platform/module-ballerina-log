@@ -2,501 +2,1127 @@
   {
     "location": {
       "filePath": "main.bal",
-      "startLine": 21,
-      "endLine": 21,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 850,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 26,
-      "endLine": 26,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 1005,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 31,
-      "endLine": 31,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 1224,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 39,
-      "endLine": 39,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 1459,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 46,
-      "endLine": 46,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 1703,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 53,
-      "endLine": 53,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 1940,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 58,
-      "endLine": 58,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 2128,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 63,
-      "endLine": 63,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 2328,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 70,
-      "endLine": 70,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 2605,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 75,
-      "endLine": 75,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 2788,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 81,
-      "endLine": 81,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 3096,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 86,
-      "endLine": 86,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 3311,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 91,
-      "endLine": 91,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 3519,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
-      "startLine": 96,
-      "endLine": 96,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 3715,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
-  },
-  {
-    "location": {
-      "filePath": "named_and_aliased.bal",
-      "startLine": 20,
-      "endLine": 20,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 776,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/named_and_aliased.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/named_and_aliased.bal"
-  },
-  {
-    "location": {
-      "filePath": "named_and_aliased.bal",
-      "startLine": 25,
-      "endLine": 25,
-      "startColumn": 0,
-      "endColumn": 6,
-      "startOffset": 988,
-      "length": 6
-    },
-    "rule": {
-      "id": "ballerina:3",
-      "numericId": 3,
-      "description": "Non isolated public function",
-      "ruleKind": "CODE_SMELL"
-    },
-    "source": "BUILT_IN",
-    "fileName": "rule2/named_and_aliased.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/named_and_aliased.bal"
-  },
-  {
-    "location": {
-      "filePath": "main.bal",
       "startLine": 22,
       "endLine": 22,
-      "startColumn": 28,
-      "endColumn": 50,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 850,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToTemp` is not `isolated`.",
+    "hint": "Mark function `logToTemp` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "473684b53cfca957a7ef12d9aaf02b2f:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 23,
+      "endLine": 23,
+      "startColumn": 29,
+      "endColumn": 51,
       "startOffset": 923,
-      "length": 22
+      "length": 22,
+      "snippet": "\"/tmp/application.log\""
     },
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "`\"/tmp/application.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `\"/tmp/application.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "16e50f5217e89e48d4792052b16a98a9:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
       "startLine": 27,
       "endLine": 27,
-      "startColumn": 28,
-      "endColumn": 68,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 1005,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToTempFromEnvironment` is not `isolated`.",
+    "hint": "Mark function `logToTempFromEnvironment` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "ca93aee54eaef7eb48b7072a9a5ddb3d:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 28,
+      "endLine": 28,
+      "startColumn": 29,
+      "endColumn": 69,
       "startOffset": 1093,
-      "length": 40
+      "length": 40,
+      "snippet": "os:getEnv(\"TMPDIR\") + \"/application.log\""
     },
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "`os:getEnv(\"TMPDIR\") + \"/application.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `os:getEnv(\"TMPDIR\") + \"/application.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "b2fae43997f5aef08fb585521a100369:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
       "startLine": 32,
       "endLine": 32,
-      "startColumn": 42,
-      "endColumn": 68,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 1224,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToTempWithBoundResult` is not `isolated`.",
+    "hint": "Mark function `logToTempWithBoundResult` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "d4c1645f04ccd00ec7da1f43983c40dd:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 33,
+      "endLine": 33,
+      "startColumn": 43,
+      "endColumn": 69,
       "startOffset": 1311,
-      "length": 26
+      "length": 26,
+      "snippet": "\"/var/tmp/application.log\""
     },
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "`\"/var/tmp/application.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `\"/var/tmp/application.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "979f1f001a7124ec69587702983f23a9:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
-      "startLine": 41,
-      "endLine": 41,
-      "startColumn": 47,
-      "endColumn": 65,
-      "startOffset": 1608,
-      "length": 18
+      "startLine": 40,
+      "endLine": 40,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 1459,
+      "length": 6,
+      "snippet": "public"
     },
     "rule": {
-      "id": "ballerina/log:2",
-      "numericId": 2,
-      "description": "A log file is written to a directory that any local user can write to.",
-      "ruleKind": "VULNERABILITY"
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToTempViaLoggerConfig` is not `isolated`.",
+    "hint": "Mark function `logToTempViaLoggerConfig` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "3b47fd5bbf8aba82806bb08a44cc2603:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
-      "startLine": 48,
-      "endLine": 48,
+      "startLine": 42,
+      "endLine": 42,
       "startColumn": 48,
-      "endColumn": 70,
-      "startOffset": 1857,
-      "length": 22
+      "endColumn": 66,
+      "startOffset": 1608,
+      "length": 18,
+      "snippet": "\"/tmp/service.log\""
     },
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "`\"/tmp/service.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `\"/tmp/service.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "77397af081a75b0ea48244d98ce3a153:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 47,
+      "endLine": 47,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 1703,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToTempViaNamedDestinations` is not `isolated`.",
+    "hint": "Mark function `logToTempViaNamedDestinations` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "b867a8d79f48ade1e654c15f68d9c874:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 49,
+      "endLine": 49,
+      "startColumn": 49,
+      "endColumn": 71,
+      "startOffset": 1857,
+      "length": 22,
+      "snippet": "\"/dev/shm/service.log\""
+    },
+    "rule": {
+      "id": "ballerina/log:2",
+      "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
+      "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
+      "ruleKind": "VULNERABILITY"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "`\"/dev/shm/service.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `\"/dev/shm/service.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "7d4fcc8da0f0453bc36e60c93795b32b:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 54,
+      "endLine": 54,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 1940,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToOwnedDirectory` is not `isolated`.",
+    "hint": "Mark function `logToOwnedDirectory` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "517828cba080f6a01aa385b211e21436:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 59,
+      "endLine": 59,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 2128,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToSimilarlyNamedDirectory` is not `isolated`.",
+    "hint": "Mark function `logToSimilarlyNamedDirectory` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "e2edca17ba1abb6f2c43406eb920d27c:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 64,
+      "endLine": 64,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 2328,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToOwnedDirectoryViaLoggerConfig` is not `isolated`.",
+    "hint": "Mark function `logToOwnedDirectoryViaLoggerConfig` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "5e021423b336fdc289daa2a347d7fef9:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 71,
+      "endLine": 71,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 2605,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToUppercaseTemp` is not `isolated`.",
+    "hint": "Mark function `logToUppercaseTemp` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "65f6cd59d26e33a28c493b8603df8e1a:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 76,
+      "endLine": 76,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 2788,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToLowercaseEnvironmentVariable` is not `isolated`.",
+    "hint": "Mark function `logToLowercaseEnvironmentVariable` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "4c9744a65cc6d98b1abb50e864fcee8e:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 82,
+      "endLine": 82,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 3096,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToPosixPathWithBackslash` is not `isolated`.",
+    "hint": "Mark function `logToPosixPathWithBackslash` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "74ddec0e8df2a70fc73144cacff5dd47:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
       "startLine": 87,
       "endLine": 87,
-      "startColumn": 28,
-      "endColumn": 55,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 3311,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToWindowsTemp` is not `isolated`.",
+    "hint": "Mark function `logToWindowsTemp` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "0d645c8627f3e74efe6aaeb2fdc2b019:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 88,
+      "endLine": 88,
+      "startColumn": 29,
+      "endColumn": 56,
       "startOffset": 3391,
-      "length": 27
+      "length": 27,
+      "snippet": "\"C:\\\\Temp\\\\application.log\""
     },
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "`\"C:\\\\Temp\\\\application.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `\"C:\\\\Temp\\\\application.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "7e3265d934cfad482d8f5ec1a877cc5e:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 92,
+      "endLine": 92,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 3519,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToConcatenatedSiblingPath` is not `isolated`.",
+    "hint": "Mark function `logToConcatenatedSiblingPath` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "afde0a632bd8dca09938548c9dfa337e:1"
+    }
   },
   {
     "location": {
       "filePath": "main.bal",
       "startLine": 97,
       "endLine": 97,
-      "startColumn": 28,
-      "endColumn": 48,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 3715,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToConcatenatedPath` is not `isolated`.",
+    "hint": "Mark function `logToConcatenatedPath` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "e72a55f760edeac8c76fc0e3c92d1548:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 98,
+      "endLine": 98,
+      "startColumn": 29,
+      "endColumn": 49,
       "startOffset": 3800,
-      "length": 20
+      "length": 20,
+      "snippet": "\"/tmp\" + \"/file.log\""
     },
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/main.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal"
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "`\"/tmp\" + \"/file.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `\"/tmp\" + \"/file.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "0630c210bd58f520535f10716ded34d3:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 102,
+      "endLine": 102,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 3926,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "Public function `logToLongTempPath` is not `isolated`.",
+    "hint": "Mark function `logToLongTempPath` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "e60aa5fb232768ae719cc0e3e3b32ae1:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "main.bal",
+      "startLine": 103,
+      "endLine": 103,
+      "startColumn": 29,
+      "endColumn": 99,
+      "startOffset": 4007,
+      "length": 70,
+      "snippet": "\"/tmp/reports/production/archived/quarterly/summaries/application.log\""
+    },
+    "rule": {
+      "id": "ballerina/log:2",
+      "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
+      "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
+      "ruleKind": "VULNERABILITY"
+    },
+    "source": "BUILT_IN",
+    "fileName": "main.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/main.bal",
+    "message": "The log file is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "e8eb3498d0658554aaa369dcb6a1f18f:1"
+    }
   },
   {
     "location": {
       "filePath": "named_and_aliased.bal",
       "startLine": 21,
       "endLine": 21,
-      "startColumn": 28,
-      "endColumn": 69,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 776,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "named_and_aliased.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/named_and_aliased.bal",
+    "message": "Public function `logToTempFromAliasedEnvironment` is not `isolated`.",
+    "hint": "Mark function `logToTempFromAliasedEnvironment` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "9dbb6e4ac135e47ee479c959e5adbde6:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "named_and_aliased.bal",
+      "startLine": 22,
+      "endLine": 22,
+      "startColumn": 29,
+      "endColumn": 70,
       "startOffset": 871,
-      "length": 41
+      "length": 41,
+      "snippet": "env:getEnv(\"TMPDIR\") + \"/application.log\""
     },
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/named_and_aliased.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/named_and_aliased.bal"
+    "fileName": "named_and_aliased.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/named_and_aliased.bal",
+    "message": "`env:getEnv(\"TMPDIR\") + \"/application.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `env:getEnv(\"TMPDIR\") + \"/application.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "b366bdfd5c44b955df96b701dcac3fd8:1"
+    }
   },
   {
     "location": {
       "filePath": "named_and_aliased.bal",
       "startLine": 26,
       "endLine": 26,
-      "startColumn": 59,
-      "endColumn": 81,
+      "startColumn": 1,
+      "endColumn": 7,
+      "startOffset": 988,
+      "length": 6,
+      "snippet": "public"
+    },
+    "rule": {
+      "id": "ballerina:3",
+      "numericId": 3,
+      "name": "Public functions should be \"isolated\"",
+      "description": "A public function is not marked `isolated`.",
+      "details": "A public function that is not `isolated` cannot be called from isolated code or from concurrently running workers, because the compiler cannot prove that it is free of data races. This limits how callers can reuse it in concurrent code.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-3",
+      "severity": "LOW",
+      "tags": [
+        "concurrency"
+      ],
+      "exceptions": [
+        "A `main` function is not reported, as it is the program's entry point, not an API that other code calls.",
+        "Constructs in test sources are not reported, as they are not part of the public API of the package."
+      ],
+      "remediationEffort": "MEDIUM",
+      "ruleKind": "CODE_SMELL"
+    },
+    "source": "BUILT_IN",
+    "fileName": "named_and_aliased.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/named_and_aliased.bal",
+    "message": "Public function `logToTempWithNamedArguments` is not `isolated`.",
+    "hint": "Mark function `logToTempWithNamedArguments` as `isolated`, and fix the calls and mutable state accesses that the compiler then reports.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "07f8060e585a89eba4feac9be62dbca6:1"
+    }
+  },
+  {
+    "location": {
+      "filePath": "named_and_aliased.bal",
+      "startLine": 27,
+      "endLine": 27,
+      "startColumn": 60,
+      "endColumn": 82,
       "startOffset": 1110,
-      "length": 22
+      "length": 22,
+      "snippet": "\"/tmp/application.log\""
     },
     "rule": {
       "id": "ballerina/log:2",
       "numericId": 2,
+      "name": "Avoid writing log files to world-writable directories",
       "description": "A log file is written to a directory that any local user can write to.",
+      "details": "A world-writable directory, such as /tmp, is readable by every local account and lets another user create the log file first, so the service ends up appending to a file it does not own. That other user can then read the log as it is written or replace it outright.",
+      "helpUri": "https://ballerina.io/learn/scan-rules/#ballerina-log-2",
+      "severity": "MEDIUM",
+      "tags": [
+        "log",
+        "file-system"
+      ],
+      "standards": {
+        "cwe": [
+          379
+        ],
+        "owasp": [
+          {
+            "year": 2025,
+            "categories": [
+              1
+            ]
+          }
+        ]
+      },
+      "remediationEffort": "EASY",
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "rule2/named_and_aliased.bal",
-    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/named_and_aliased.bal"
+    "fileName": "named_and_aliased.bal",
+    "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule2/named_and_aliased.bal",
+    "message": "`\"/tmp/application.log\"` is in a directory that any local user can write to.",
+    "hint": "Write the log file under a directory that the service owns instead of `\"/tmp/application.log\"`.",
+    "partialFingerprints": {
+      "ballerinaScanHash/v1": "f1e6c45899963183a22c90ee87f564aa:1"
+    }
   }
 ]
