@@ -1,11 +1,13 @@
 # Change Log
 This file contains all the notable changes done to the Ballerina Log package through the releases.
 
-## [2.17.2] - 2026-10-16
+## [2.17.3] - 2026-12-23
 
 ### Added
 
 - [Add a message, a hint and metadata to each static code analysis rule, and name the code of each issue with scan tool 1.0.0 or later](https://github.com/ballerina-platform/module-ballerina-log/pull/1468)
+
+## [2.17.2] - 2026-10-16
 
 ### Changed
 
