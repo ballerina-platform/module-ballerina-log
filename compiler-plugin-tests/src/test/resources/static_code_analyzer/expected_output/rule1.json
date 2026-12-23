@@ -39,7 +39,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -87,7 +87,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -135,7 +135,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -183,7 +183,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -231,7 +231,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -279,7 +279,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -327,7 +327,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `user` is written to the log.",
     "hint": "Remove `user` from the log statement, or redact it before logging.",
@@ -375,7 +375,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -423,7 +423,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `user` is written to the log.",
     "hint": "Remove `user` from the log statement, or redact it before logging.",
@@ -471,7 +471,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -519,7 +519,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `user` is written to the log.",
     "hint": "Remove `user` from the log statement, or redact it before logging.",
@@ -567,7 +567,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -615,7 +615,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
@@ -663,7 +663,7 @@
       "ruleKind": "VULNERABILITY"
     },
     "source": "BUILT_IN",
-    "fileName": "main.bal",
+    "fileName": "rule1/main.bal",
     "filePath": "module-ballerina-log/compiler-plugin-tests/src/test/resources/static_code_analyzer/ballerina_packages/rule1/main.bal",
     "message": "Configurable variable `password` is written to the log.",
     "hint": "Remove `password` from the log statement, or redact it before logging.",
